@@ -1,6 +1,6 @@
 # Welcome to the MQuiz !!
 
-**# --------DATABASE MYSQL---------**
+**--------DATABASE MYSQL---------**
 ### create database Authenticate;
 ### use Authenticate;
 
@@ -19,4 +19,6 @@
 ###     total_questions INT NOT NULL,
 ###     FOREIGN KEY (user_id) REFERENCES user(username)
 ### );
+
+**To execute python file run command- streamlit run "file path"**
 
